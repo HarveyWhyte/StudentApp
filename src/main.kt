@@ -21,9 +21,13 @@ fun main() {
             student.mark = mark
             students.add(student)
         }
-        for (student in students) {
-            println(student.toString())
+        println("Any more? (Y/N) ")
+        val anyMore = readln()
+        if (anyMore == "N") {
+            loop = false
         }
-
+    }
+    for (student in students) {
+        println(student.toString())
     }
 }
